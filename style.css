@@ -1,0 +1,28 @@
+:root { --fond: #0f0f12; --carte: #1b1b20; --texte: #e9e9ee; --doux: #a3a2ad; --accent: #ffb478; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fond); color: var(--texte); font: 17px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
+a { color: var(--accent); }
+main, header, footer { max-width: 980px; margin: 0 auto; padding: 0 24px; }
+header { display: flex; align-items: center; gap: 12px; padding-top: 28px; }
+header a { color: var(--texte); text-decoration: none; font-weight: 600; }
+header img { width: 32px; height: 32px; }
+.hero { text-align: center; padding: 64px 0 32px; }
+.hero img.icone { width: 112px; height: 112px; }
+h1 { font-size: 46px; line-height: 1.15; margin: 16px 0 8px; letter-spacing: -0.5px; }
+h2 { font-size: 26px; margin: 48px 0 12px; }
+.sous { color: var(--doux); font-size: 21px; margin: 0 auto 28px; max-width: 680px; }
+.bouton { display: inline-block; background: var(--accent); color: #1b1208; font-weight: 600; padding: 12px 26px; border-radius: 999px; text-decoration: none; }
+.bouton.second { background: var(--carte); color: var(--texte); margin-left: 8px; }
+.note { color: var(--doux); font-size: 14px; margin-top: 10px; }
+.grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin: 16px 0; }
+.carte { background: var(--carte); border-radius: 18px; padding: 20px 22px; }
+.carte h3 { margin: 0 0 6px; font-size: 19px; }
+.carte p { margin: 0; color: var(--doux); }
+figure { margin: 28px 0; }
+figure img { width: 100%; border-radius: 16px; display: block; }
+figcaption { color: var(--doux); font-size: 14px; text-align: center; margin-top: 8px; }
+footer { color: var(--doux); font-size: 14px; padding-top: 40px; padding-bottom: 48px; border-top: 1px solid #26262c; margin-top: 64px; }
+footer a { color: var(--doux); }
+.texte { max-width: 760px; }
+.texte h2 { color: var(--accent); font-size: 21px; margin-top: 36px; }
+.texte li { margin: 4px 0; }
